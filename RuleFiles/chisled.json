@@ -1,0 +1,8 @@
+
+{
+    "definition" : {
+        "texture": "parent.replace(':', ':' + \"chisled_\", 1)",
+        "name": "\"Chisled \" + parent",
+        "hardness": "parent * 1.2"
+    }
+}
