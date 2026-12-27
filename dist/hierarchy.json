@@ -1,0 +1,7 @@
+{
+    "Destination Folder": "C:\\Users\\patri\\MCreatorWorkspaces\\variantstests\\elements",
+    
+    "TestBlock.mod.json" : [
+        {"ChisledTestBlock.mod.json" : "RuleFiles/Chisled.json"}
+    ]
+}
